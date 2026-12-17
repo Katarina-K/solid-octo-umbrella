@@ -9,7 +9,7 @@ def nc_max(list_of_numbers):
         return max
 
 
-#tests
+# tests
 
 def test_if_there_is_no_value():
     list_of_numbers = []
